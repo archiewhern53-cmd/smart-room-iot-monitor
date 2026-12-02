@@ -1,0 +1,1666 @@
+[
+  {
+    "id": 1,
+    "device_id": "TEST",
+    "temperature_c": 24.5,
+    "humidity_percent": 50,
+    "status": "NORMAL",
+    "recorded_at": "2026-11-25T10:20:22.327Z"
+  },
+  {
+    "id": 2,
+    "device_id": "TEST",
+    "temperature_c": 24.5,
+    "humidity_percent": 50,
+    "status": "NORMAL",
+    "recorded_at": "2026-11-26T07:37:20.886Z"
+  },
+  {
+    "id": 3,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 27.6,
+    "humidity_percent": 58,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:25:39.327Z"
+  },
+  {
+    "id": 4,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 27.6,
+    "humidity_percent": 58,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:27:37.230Z"
+  },
+  {
+    "id": 5,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 27.6,
+    "humidity_percent": 59,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:32:34.521Z"
+  },
+  {
+    "id": 6,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 27.6,
+    "humidity_percent": 58,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:34:53.697Z"
+  },
+  {
+    "id": 7,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 27.6,
+    "humidity_percent": 58,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:36:59.308Z"
+  },
+  {
+    "id": 8,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29.8,
+    "humidity_percent": 62,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:38:02.634Z"
+  },
+  {
+    "id": 9,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29.8,
+    "humidity_percent": 52,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:40:04.114Z"
+  },
+  {
+    "id": 10,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 54,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:41:33.470Z"
+  },
+  {
+    "id": 11,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:43:43.704Z"
+  },
+  {
+    "id": 12,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:44:15.343Z"
+  },
+  {
+    "id": 13,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 56,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:45:30.004Z"
+  },
+  {
+    "id": 14,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 56,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:46:28.070Z"
+  },
+  {
+    "id": 15,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29.8,
+    "humidity_percent": 58,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:50:06.206Z"
+  },
+  {
+    "id": 16,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 54,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:52:01.145Z"
+  },
+  {
+    "id": 17,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 54,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:53:59.545Z"
+  },
+  {
+    "id": 18,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:54:28.495Z"
+  },
+  {
+    "id": 19,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:55:03.405Z"
+  },
+  {
+    "id": 20,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:55:26.214Z"
+  },
+  {
+    "id": 21,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:55:59.074Z"
+  },
+  {
+    "id": 22,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:56:32.287Z"
+  },
+  {
+    "id": 23,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:57:03.478Z"
+  },
+  {
+    "id": 24,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:58:01.698Z"
+  },
+  {
+    "id": 25,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:58:31.771Z"
+  },
+  {
+    "id": 26,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:59:08.502Z"
+  },
+  {
+    "id": 27,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T11:59:34.658Z"
+  },
+  {
+    "id": 28,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:01:45.496Z"
+  },
+  {
+    "id": 29,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.1,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:02:17.697Z"
+  },
+  {
+    "id": 30,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:03:56.405Z"
+  },
+  {
+    "id": 31,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.1,
+    "humidity_percent": 56,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:05:28.873Z"
+  },
+  {
+    "id": 32,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 56,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:05:57.399Z"
+  },
+  {
+    "id": 33,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:06:25.379Z"
+  },
+  {
+    "id": 34,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.1,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:07:26.758Z"
+  },
+  {
+    "id": 35,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.1,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:08:02.591Z"
+  },
+  {
+    "id": 36,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.1,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:08:37.885Z"
+  },
+  {
+    "id": 37,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:09:40.647Z"
+  },
+  {
+    "id": 38,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:09:49.796Z"
+  },
+  {
+    "id": 39,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:09:56.641Z"
+  },
+  {
+    "id": 40,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:10:03.959Z"
+  },
+  {
+    "id": 41,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:10:09.799Z"
+  },
+  {
+    "id": 42,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:10:13.921Z"
+  },
+  {
+    "id": 43,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:10:15.153Z"
+  },
+  {
+    "id": 44,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 55,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:10:19.657Z"
+  },
+  {
+    "id": 45,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 56,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:10:24.168Z"
+  },
+  {
+    "id": 46,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 56,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:10:29.388Z"
+  },
+  {
+    "id": 47,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28,
+    "humidity_percent": 56,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:10:29.902Z"
+  },
+  {
+    "id": 48,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.1,
+    "humidity_percent": 58,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:10:39.389Z"
+  },
+  {
+    "id": 49,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 58,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:10:40.024Z"
+  },
+  {
+    "id": 50,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 35.6,
+    "humidity_percent": 53,
+    "status": "WARNING",
+    "recorded_at": "2026-12-02T12:11:10.941Z"
+  },
+  {
+    "id": 51,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 35.2,
+    "humidity_percent": 50,
+    "status": "WARNING",
+    "recorded_at": "2026-12-02T12:11:17.785Z"
+  },
+  {
+    "id": 52,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 34.7,
+    "humidity_percent": 60,
+    "status": "WARNING",
+    "recorded_at": "2026-12-02T12:11:45.375Z"
+  },
+  {
+    "id": 53,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 30.8,
+    "humidity_percent": 49,
+    "status": "WARNING",
+    "recorded_at": "2026-12-02T12:11:56.177Z"
+  },
+  {
+    "id": 54,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29.6,
+    "humidity_percent": 52,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:12:00.466Z"
+  },
+  {
+    "id": 55,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 35.2,
+    "humidity_percent": 49,
+    "status": "WARNING",
+    "recorded_at": "2026-12-02T12:12:04.960Z"
+  },
+  {
+    "id": 56,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29.3,
+    "humidity_percent": 52,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:12:05.187Z"
+  },
+  {
+    "id": 57,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29.3,
+    "humidity_percent": 52,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:12:13.037Z"
+  },
+  {
+    "id": 58,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29.3,
+    "humidity_percent": 52,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:12:13.932Z"
+  },
+  {
+    "id": 59,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29.4,
+    "humidity_percent": 52,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:12:30.726Z"
+  },
+  {
+    "id": 60,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29.3,
+    "humidity_percent": 52,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:12:48.349Z"
+  },
+  {
+    "id": 61,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29.3,
+    "humidity_percent": 52,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:13:14.000Z"
+  },
+  {
+    "id": 62,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29.3,
+    "humidity_percent": 52,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:13:24.856Z"
+  },
+  {
+    "id": 63,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29.3,
+    "humidity_percent": 52,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:13:25.863Z"
+  },
+  {
+    "id": 64,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29.3,
+    "humidity_percent": 52,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:13:27.210Z"
+  },
+  {
+    "id": 65,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:13:31.424Z"
+  },
+  {
+    "id": 66,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:13:35.865Z"
+  },
+  {
+    "id": 67,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:13:44.891Z"
+  },
+  {
+    "id": 68,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:13:48.277Z"
+  },
+  {
+    "id": 69,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 29,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:13:52.934Z"
+  },
+  {
+    "id": 70,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:13:59.476Z"
+  },
+  {
+    "id": 71,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:13:59.740Z"
+  },
+  {
+    "id": 72,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:06.259Z"
+  },
+  {
+    "id": 73,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:12.688Z"
+  },
+  {
+    "id": 74,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:15.622Z"
+  },
+  {
+    "id": 75,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:19.166Z"
+  },
+  {
+    "id": 76,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:19.951Z"
+  },
+  {
+    "id": 77,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:24.791Z"
+  },
+  {
+    "id": 78,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:28.360Z"
+  },
+  {
+    "id": 79,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:32.541Z"
+  },
+  {
+    "id": 80,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:36.501Z"
+  },
+  {
+    "id": 81,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:40.123Z"
+  },
+  {
+    "id": 82,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:43.910Z"
+  },
+  {
+    "id": 83,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:47.797Z"
+  },
+  {
+    "id": 84,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:51.432Z"
+  },
+  {
+    "id": 85,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:55.422Z"
+  },
+  {
+    "id": 86,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:14:59.572Z"
+  },
+  {
+    "id": 87,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:04.096Z"
+  },
+  {
+    "id": 88,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:08.277Z"
+  },
+  {
+    "id": 89,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:11.656Z"
+  },
+  {
+    "id": 90,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:15.454Z"
+  },
+  {
+    "id": 91,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:20.156Z"
+  },
+  {
+    "id": 92,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:23.656Z"
+  },
+  {
+    "id": 93,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:27.565Z"
+  },
+  {
+    "id": 94,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:31.763Z"
+  },
+  {
+    "id": 95,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:35.447Z"
+  },
+  {
+    "id": 96,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:39.509Z"
+  },
+  {
+    "id": 97,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:44.527Z"
+  },
+  {
+    "id": 98,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:50.014Z"
+  },
+  {
+    "id": 99,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:50.672Z"
+  },
+  {
+    "id": 100,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:54.764Z"
+  },
+  {
+    "id": 101,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.9,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:15:58.760Z"
+  },
+  {
+    "id": 102,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.6,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:02.565Z"
+  },
+  {
+    "id": 103,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:06.642Z"
+  },
+  {
+    "id": 104,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:10.634Z"
+  },
+  {
+    "id": 105,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:15.351Z"
+  },
+  {
+    "id": 106,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:18.728Z"
+  },
+  {
+    "id": 107,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:25.990Z"
+  },
+  {
+    "id": 108,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:26.296Z"
+  },
+  {
+    "id": 109,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:30.393Z"
+  },
+  {
+    "id": 110,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:34.288Z"
+  },
+  {
+    "id": 111,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:38.275Z"
+  },
+  {
+    "id": 112,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:42.330Z"
+  },
+  {
+    "id": 113,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:46.370Z"
+  },
+  {
+    "id": 114,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:50.283Z"
+  },
+  {
+    "id": 115,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:56.922Z"
+  },
+  {
+    "id": 116,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:16:59.496Z"
+  },
+  {
+    "id": 117,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:17:05.283Z"
+  },
+  {
+    "id": 118,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:17:10.744Z"
+  },
+  {
+    "id": 119,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:17:11.052Z"
+  },
+  {
+    "id": 120,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:17:20.541Z"
+  },
+  {
+    "id": 121,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:17:25.306Z"
+  },
+  {
+    "id": 122,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:17:29.184Z"
+  },
+  {
+    "id": 123,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:17:32.359Z"
+  },
+  {
+    "id": 124,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:17:36.251Z"
+  },
+  {
+    "id": 125,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:17:40.859Z"
+  },
+  {
+    "id": 126,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:17:45.258Z"
+  },
+  {
+    "id": 127,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:17:48.247Z"
+  },
+  {
+    "id": 128,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:17:52.748Z"
+  },
+  {
+    "id": 129,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:17:56.530Z"
+  },
+  {
+    "id": 130,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:03.624Z"
+  },
+  {
+    "id": 131,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:05.036Z"
+  },
+  {
+    "id": 132,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:10.715Z"
+  },
+  {
+    "id": 133,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:13.885Z"
+  },
+  {
+    "id": 134,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:17.004Z"
+  },
+  {
+    "id": 135,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:17.328Z"
+  },
+  {
+    "id": 136,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:21.216Z"
+  },
+  {
+    "id": 137,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:25.293Z"
+  },
+  {
+    "id": 138,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:36.931Z"
+  },
+  {
+    "id": 139,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:39.324Z"
+  },
+  {
+    "id": 140,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:39.349Z"
+  },
+  {
+    "id": 141,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:44.652Z"
+  },
+  {
+    "id": 142,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:47.297Z"
+  },
+  {
+    "id": 143,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:53.971Z"
+  },
+  {
+    "id": 144,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:54.328Z"
+  },
+  {
+    "id": 145,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:18:58.372Z"
+  },
+  {
+    "id": 146,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:19:02.386Z"
+  },
+  {
+    "id": 147,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:19:11.346Z"
+  },
+  {
+    "id": 148,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:19:21.969Z"
+  },
+  {
+    "id": 149,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:19:45.331Z"
+  },
+  {
+    "id": 150,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:19:54.481Z"
+  },
+  {
+    "id": 151,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:20:01.877Z"
+  },
+  {
+    "id": 152,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:20:01.917Z"
+  },
+  {
+    "id": 153,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:20:05.953Z"
+  },
+  {
+    "id": 154,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:20:17.767Z"
+  },
+  {
+    "id": 155,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:20:21.727Z"
+  },
+  {
+    "id": 156,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:20:21.839Z"
+  },
+  {
+    "id": 157,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:20:26.035Z"
+  },
+  {
+    "id": 158,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:20:35.388Z"
+  },
+  {
+    "id": 159,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:20:38.023Z"
+  },
+  {
+    "id": 160,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:20:40.584Z"
+  },
+  {
+    "id": 161,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:20:46.074Z"
+  },
+  {
+    "id": 162,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:20:57.361Z"
+  },
+  {
+    "id": 163,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:01.921Z"
+  },
+  {
+    "id": 164,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:02.608Z"
+  },
+  {
+    "id": 165,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:07.572Z"
+  },
+  {
+    "id": 166,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:15.932Z"
+  },
+  {
+    "id": 167,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:19.370Z"
+  },
+  {
+    "id": 168,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:19.990Z"
+  },
+  {
+    "id": 169,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:23.579Z"
+  },
+  {
+    "id": 170,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:27.566Z"
+  },
+  {
+    "id": 171,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:36.508Z"
+  },
+  {
+    "id": 172,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:36.856Z"
+  },
+  {
+    "id": 173,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:40.747Z"
+  },
+  {
+    "id": 174,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:45.343Z"
+  },
+  {
+    "id": 175,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:49.095Z"
+  },
+  {
+    "id": 176,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:52.974Z"
+  },
+  {
+    "id": 177,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:21:56.976Z"
+  },
+  {
+    "id": 178,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:22:00.966Z"
+  },
+  {
+    "id": 179,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:22:04.956Z"
+  },
+  {
+    "id": 180,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:22:10.573Z"
+  },
+  {
+    "id": 181,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:22:12.843Z"
+  },
+  {
+    "id": 182,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:22:17.027Z"
+  },
+  {
+    "id": 183,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:22:20.815Z"
+  },
+  {
+    "id": 184,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:22:26.556Z"
+  },
+  {
+    "id": 185,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:22:29.604Z"
+  },
+  {
+    "id": 186,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:22:33.511Z"
+  },
+  {
+    "id": 187,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:22:38.432Z"
+  },
+  {
+    "id": 188,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:22:41.258Z"
+  },
+  {
+    "id": 189,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:22:46.004Z"
+  },
+  {
+    "id": 190,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:08.496Z"
+  },
+  {
+    "id": 191,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:09.191Z"
+  },
+  {
+    "id": 192,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:10.925Z"
+  },
+  {
+    "id": 193,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:12.697Z"
+  },
+  {
+    "id": 194,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:16.694Z"
+  },
+  {
+    "id": 195,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:20.851Z"
+  },
+  {
+    "id": 196,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:25.038Z"
+  },
+  {
+    "id": 197,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:29.320Z"
+  },
+  {
+    "id": 198,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:34.066Z"
+  },
+  {
+    "id": 199,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:36.829Z"
+  },
+  {
+    "id": 200,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:48.468Z"
+  },
+  {
+    "id": 201,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:50.825Z"
+  },
+  {
+    "id": 202,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:57.957Z"
+  },
+  {
+    "id": 203,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:23:58.472Z"
+  },
+  {
+    "id": 204,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:24:05.067Z"
+  },
+  {
+    "id": 205,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:24:05.381Z"
+  },
+  {
+    "id": 206,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:24:12.243Z"
+  },
+  {
+    "id": 207,
+    "device_id": "SMART_ROOM_01",
+    "temperature_c": 28.5,
+    "humidity_percent": 53,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T12:24:13.163Z"
+  },
+  {
+    "id": 208,
+    "device_id": "SUPABASE_CHECK",
+    "temperature_c": 23.5,
+    "humidity_percent": 45,
+    "status": "NORMAL",
+    "recorded_at": "2026-12-02T13:02:04.738Z"
+  }
+]

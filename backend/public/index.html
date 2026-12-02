@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08111f">
+  <title>Smart Room Monitor</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">SR</div>
+        <div>
+          <p class="eyebrow">IOT ENVIRONMENT</p>
+          <h1>Smart Room Monitor</h1>
+          <p class="subtitle">Live climate and device overview</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div id="connection" class="connection" role="status">Connecting...</div>
+        <button id="theme-toggle" class="button button-quiet" type="button" aria-label="Switch to light theme">Light theme</button>
+      </div>
+    </header>
+
+    <section class="toolbar" aria-label="Dashboard controls">
+      <div class="range-picker" role="group" aria-label="History range">
+        <button class="range-button" type="button" data-hours="6" aria-pressed="false">6 hours</button>
+        <button class="range-button active" type="button" data-hours="24" aria-pressed="true">24 hours</button>
+        <button class="range-button" type="button" data-hours="168" aria-pressed="false">7 days</button>
+      </div>
+      <div class="toolbar-actions">
+        <button id="auto-refresh" class="button button-quiet" type="button" aria-pressed="true">Auto-refresh: On</button>
+        <button id="export-csv" class="button button-quiet" type="button" disabled>Export CSV</button>
+        <button id="refresh-now" class="button button-primary" type="button">Refresh</button>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Current room readings">
+      <article class="card temperature">
+        <div class="card-label"><span class="metric-icon temperature-icon" aria-hidden="true"></span>Temperature</div>
+        <div class="metric-value"><strong id="temperature">--</strong><span>&deg;C</span></div>
+        <small id="temp-limit">Limit: --&deg;C</small>
+      </article>
+      <article class="card humidity">
+        <div class="card-label"><span class="metric-icon humidity-icon" aria-hidden="true"></span>Humidity</div>
+        <div class="metric-value"><strong id="humidity">--</strong><span>%</span></div>
+        <small id="humidity-limit">Limit: --%</small>
+      </article>
+      <article id="status-card" class="card status">
+        <div class="card-label"><span class="metric-icon status-icon" aria-hidden="true"></span>Room status</div>
+        <div class="metric-value"><strong id="room-status">--</strong></div>
+        <small id="last-update">Waiting for data</small>
+      </article>
+    </section>
+
+    <section class="summary-grid" aria-label="Selected period summary">
+      <article class="summary-card">
+        <span class="summary-label">Average temperature</span>
+        <strong id="average-temperature">--</strong>
+      </article>
+      <article class="summary-card">
+        <span class="summary-label">Peak temperature</span>
+        <strong id="peak-temperature">--</strong>
+      </article>
+      <article class="summary-card">
+        <span class="summary-label">Average humidity</span>
+        <strong id="average-humidity">--</strong>
+      </article>
+      <article class="summary-card">
+        <span class="summary-label">Readings in range</span>
+        <strong id="reading-total">0</strong>
+      </article>
+    </section>
+
+    <section class="chart-card">
+      <div class="chart-header">
+        <div>
+          <p class="section-kicker">SENSOR HISTORY</p>
+          <h2 id="chart-title">Last 24 hours</h2>
+        </div>
+        <div class="legend" aria-label="Chart legend">
+          <span class="legend-item"><i class="temp-dot"></i>Temperature</span>
+          <span class="legend-item"><i class="humid-dot"></i>Humidity</span>
+        </div>
+      </div>
+      <canvas id="history-chart" role="img" aria-label="Temperature and humidity history chart"></canvas>
+    </section>
+
+    <section class="readings">
+      <div class="readings-heading">
+        <div>
+          <p class="section-kicker">DEVICE ACTIVITY</p>
+          <h2>Recent readings</h2>
+        </div>
+        <span id="table-count" class="table-count">Latest 12</span>
+      </div>
+      <div id="dashboard-error" class="error-message" role="alert" hidden></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Time</th><th scope="col">Temperature</th><th scope="col">Humidity</th><th scope="col">Status</th></tr>
+          </thead>
+          <tbody id="readings-body"><tr><td colspan="4">Loading readings...</td></tr></tbody>
+        </table>
+      </div>
+      <p class="table-note">Data refreshes every 15 seconds while auto-refresh is enabled.</p>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
